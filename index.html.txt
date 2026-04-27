@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <div class="logo">ECOTRACK</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Despre</a>
+        <a href="#">Locuri poluate</a>
+        <a href="#">Reducere poluare</a>
+        <a href="#">Informeaza-te</a>
+        <a href="#" class="btn">Inregistreaza-te</a>
+    </nav>
+</header>
+<section class="hero">
+    <h1>Monitorizarea si reducerea poluarii globale in timp real</h1>
+</section>
+<section class="features">
+    <div class="box">Date in timp real</div>
+    <div class="box">Statistici clare</div>
+    <div class="box">Recomandari eco</div>
+</section>
+<footer>
+    <p>Contacte</p>
+</footer>
+
+</body>
+</html>

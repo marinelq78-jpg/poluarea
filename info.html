@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Poluarea Globală</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e6e6e6;
+}
+
+/* NAVBAR */
+header {
+    width: 90%;
+    margin: 15px auto;
+    background: #cfd8e6;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    animation: slideDown 0.8s ease;
+}
+
+.logo img {
+    width: 55px;
+    margin-right: 15px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5a8dee;
+}
+
+/* MAIN */
+main {
+    width: 55%;
+    margin: auto;
+    background: #f7f9fc;
+    padding: 20px;
+    border-radius: 10px;
+    animation: fadeIn 1s ease;
+}
+
+/* TEXT */
+p {
+    line-height: 1.6;
+    color: #444;
+}
+
+/* IMAGE */
+.main-img {
+    width: 100%;
+    margin: 30px 0;
+    border-radius: 50px;
+    animation: zoomIn 1s ease;
+}
+
+/* BOXES */
+.box-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.box {
+    flex: 1;
+    background: #dbe7f5;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+    animation: fadeUp 1s ease;
+}
+
+.box:hover {
+    background: #bcd2f0;
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    width: 55%;
+    height: 40px;
+    margin: 20px auto;
+    background: #8aa9c9;
+    border-radius: 5px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes slideDown {
+    from {transform: translateY(-30px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes zoomIn {
+    from {transform: scale(1.05); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Untitled design (1).png">
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="despre.html">Despre</a>
+      <a href="locuri.html">Locuri poluate</a>
+      <a href="reducere.html">Reducerea poluării</a>
+      <a href="info.html">Informează-te</a>
+    </nav>
+</header>
+
+<main>
+
+<p>
+Poluarea globală reprezintă contaminarea mediului înconjurător la scară largă, afectând aerul, apa, solul și chiar echilibrul natural al planetei. Este una dintre cele mai mari probleme ale lumii moderne, deoarece influențează direct sănătatea oamenilor, biodiversitatea și clima.
+</p>
+
+<p>
+Poluarea apare în principal din activitățile umane, precum industria, transportul, agricultura intensivă și consumul excesiv de resurse. Arderea combustibililor fosili, cum ar fi petrolul și cărbunele, eliberează în atmosferă gaze nocive care contribuie la încălzirea globală. De asemenea, deșeurile aruncate necontrolat și utilizarea substanțelor chimice afectează grav apa și solul.
+</p>
+
+<img src="df6a89dd126cc4e321b39d3f4032f240.jpg" class="main-img">
+
+<p>
+Există mai multe tipuri de poluare. Poluarea aerului este cauzată de emisii de gaze și particule toxice, afectând respirația și sănătatea oamenilor. Poluarea apei apare atunci când substanțe periculoase ajung în râuri, lacuri și oceane, punând în pericol viața acvatică. Poluarea solului este provocată de deșeuri și chimicale, reducând fertilitatea și afectând producția de alimente. Alte forme includ poluarea fonică, luminoasă, termică și radioactivă, fiecare având efecte negative asupra mediului și organismelor vii.
+</p>
+
+<p>
+Impactul poluării globale este foarte serios. Aceasta contribuie la schimbările climatice, topirea ghețarilor și creșterea nivelului mărilor. În același timp, duce la dispariția unor specii de plante și animale și provoacă numeroase probleme de sănătate, precum boli respiratorii sau cardiovasculare.
+</p>
+
+<!-- CASETE -->
+<div class="box-container">
+ <a href="https://reportpollution.org/" target="_blank" class="box">
+    🗺️<br><br>
+    <strong>Vezi Harta</strong><br>
+    Explorează zonele afectate de poluare
+</a>
+
+<a href="interactiune.html" class="box">
+    💬<br><br>
+    <strong>Interacționează</strong><br>
+    Spune-ne părerea ta despre poluare
+</a>
+
+</div>
+
+</main>
+
+<footer></footer>
+
+</body>
+</html>   

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Reducerea Poluării</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e9ecef;
+}
+
+header {
+    width: 90%;
+    margin: 15px auto;
+    background: #d6d9e6;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    animation: slideDown 0.8s ease;
+}
+
+.logo img {
+    width: 55px;
+    margin-right: 15px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #6c8cff;
+}
+
+main {
+    width: 55%;
+    margin: auto;
+    background: #f7f8fc;
+    padding: 20px;
+    border-radius: 10px;
+    animation: fadeIn 1s ease;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 10px;
+    animation: zoomIn 1.2s ease;
+}
+
+.section {
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.section:nth-child(2) { animation-delay: 0.2s; }
+.section:nth-child(3) { animation-delay: 0.4s; }
+.section:nth-child(4) { animation-delay: 0.6s; }
+.section:nth-child(5) { animation-delay: 0.8s; }
+.section:nth-child(6) { animation-delay: 1s; }
+.section:nth-child(7) { animation-delay: 1.2s; }
+
+.title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+p {
+    line-height: 1.6;
+    color: #444;
+}
+
+footer {
+    width: 55%;
+    height: 40px;
+    margin: 20px auto;
+    background: #6c6f8a;
+    border-radius: 5px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {transform: translateY(-30px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes zoomIn {
+    from {transform: scale(1.05); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Untitled design (1).png">
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="despre.html">Despre</a>
+      <a href="locuri.html">Locuri poluate</a>
+      <a href="reducere.html">Reducerea poluării</a>
+      <a href="info.html">Informează-te</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero">
+    <img src="reducere1.jpg">
+</div>
+
+<div class="section">
+<p><strong>🌍 Reducerea poluării – Acționează pentru un viitor curat!</strong><br>
+Reducerea poluării începe cu fiecare dintre noi. Prin alegeri simple și conștiente, putem contribui la protejarea mediului și la menținerea unui echilibru sănătos al naturii. Descoperă cum poți face diferența în viața de zi cu zi.</p>
+</div>
+
+<div class="section">
+<p class="title">🌫️ Poluarea aerului</p>
+<p>Aerul curat este esențial pentru sănătatea noastră. Alegerea transportului public, mersul pe jos sau utilizarea bicicletei reduce semnificativ emisiile de gaze nocive. În același timp, folosirea surselor de energie regenerabilă, precum energia solară sau eoliană, ajută la diminuarea poluării. Plantarea copacilor contribuie direct la purificarea aerului și la reducerea dioxidului de carbon.</p>
+</div>
+
+<div class="section">
+<p class="title">💧 Poluarea apei</p>
+<p>Apa este o resursă vitală care trebuie protejată. Evitarea aruncării deșeurilor în râuri, lacuri sau oceane și utilizarea responsabilă a substanțelor chimice contribuie la menținerea calității apei. Tratarea apelor uzate și reducerea consumului de plastic sunt pași importanți pentru protejarea ecosistemelor acvatice și a vieții marine.</p>
+</div>
+
+<div class="section">
+<p class="title">🌱 Poluarea solului</p>
+<p>Solul sănătos este baza agriculturii și a vieții pe uscat. Colectarea selectivă și reciclarea reduc cantitatea de deșeuri care ajunge în natură. Limitarea utilizării pesticidelor și compostarea resturilor organice ajută la menținerea fertilității solului.
+  De asemenea, reciclarea corectă a deșeurilor electronice previne contaminarea cu substanțe toxice.</p>
+</div>
+
+<div class="section">
+<p class="title">🔊 Poluarea fonică</p>
+<p>Zgomotul excesiv afectează atât oamenii, cât și animalele. Reducerea sunetelor puternice și utilizarea echipamentelor mai silențioase contribuie la un mediu mai liniștit. Spațiile verzi au un rol important în absorbția zgomotului și în crearea unui ambient relaxant.</p>
+</div>
+
+<div class="section">
+<p class="title">💡 Poluarea luminoasă</p>
+<p>Lumina artificială în exces perturbă ritmul natural al organismelor vii. Utilizarea iluminatului doar atunci când este necesar și direcționarea corectă a surselor de lumină pot reduce acest tip de poluare. Sistemele inteligente de iluminat ajută la economisirea energiei și la protejarea mediului.</p>
+</div>
+
+<div class="section">
+<p class="title">🌡️ Poluarea termică</p>
+<p>Creșterea temperaturii apei din mediul natural poate afecta grav ecosistemele acvatice. Răcirea apei utilizate în industrie înainte de deversare și utilizarea tehnologiilor moderne contribuie la menținerea echilibrului natural. Monitorizarea constantă este esențială pentru prevenirea efectelor negative.</p>
+</div>
+
+<div class="section">
+<p class="title">☢️ Poluarea radioactivă</p>
+<p>Acest tip de poluare necesită o atenție deosebită. Gestionarea sigură a deșeurilor radioactive și utilizarea responsabilă a energiei nucleare sunt esențiale pentru prevenirea contaminării. Monitorizarea zonelor afectate și investițiile în tehnologii sigure contribuie la protejarea mediului și a sănătății umane.</p>
+</div>
+
+</main>
+
+<footer></footer>
+
+</body>
+</html>  

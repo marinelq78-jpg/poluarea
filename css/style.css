@@ -1,0 +1,173 @@
+/* RESET MINIM (fără img global!) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef6f3;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* DOAR LOGO CONTROLAT */
+.logo img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+/* TEXT LOGO */
+.logo span {
+    font-weight: bold;
+    color: #2e6f60;
+    font-size: 18px;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    gap: 15px;
+
+    background: rgba(255,255,255,0.7);
+    padding: 8px 15px;
+    border-radius: 30px;
+}
+
+/* LINKURI */
+nav a {
+    text-decoration: none;
+    color: #333;
+
+    padding: 8px 16px;
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+nav a:hover {
+    background: #d8efe7;
+    transform: translateY(-2px);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("padure.jpg") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 80px;
+}
+
+/* BOX TEXT */
+.overlay {
+    background: rgba(255,255,255,0.75);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+
+    animation: fadeIn 1.2s ease;
+}
+
+/* TITLU */
+.overlay h1 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+
+    animation: slideDown 1s ease;
+}
+
+/* BUTON */
+.overlay button {
+    padding: 12px 25px;
+    border: none;
+
+    background: #7fd1b9;
+    color: white;
+
+    border-radius: 25px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER BUTON */
+.overlay button:hover {
+    background: #5fbfa6;
+    transform: scale(1.05);
+}
+
+/* ANIMATII */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TELEFON */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .overlay {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .overlay h1 {
+        font-size: 20px;
+    }
+}

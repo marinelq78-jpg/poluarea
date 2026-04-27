@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecotrack</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #e6f4ea;
+    animation: fadeIn 1s ease;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: #e8f5e9;
+    animation: slideDown 0.8s ease;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #000;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 40px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.logo img:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.menu {
+    margin-left: auto;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #47a84b;
+    transform: scale(1.1);
+}
+
+.section {
+    display: none;
+    padding: 50px;
+    animation: fadeUp 0.6s ease;
+}
+
+.active {
+    display: block;
+}
+
+.hero {
+    background: url("main3.jpg") no-repeat center/cover;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    position: relative;
+}
+
+/* fundal semi-transparent */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+/* text fara patrat */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    padding: 40px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: left;
+    color: #f5f5f5;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #47a84b;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #2e7d32;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">
+        <img src="Untitled design (1).png">
+        ECOTRACK
+    </div>
+
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="despre.html">Despre</a>
+        <a href="locuri.html">Locuri poluate</a>
+        <a href="reducere.html">Reducerea poluării</a>
+        <a href="info.html">Informează-te</a>
+    </div>
+</div>
+
+<div id="home" class="section active hero">
+    <div class="hero-content">
+        <h1>
+            Monitorizarea și reducerea<br>
+            poluării globale în timp real
+        </h1>
+
+        <p>
+            Ecotrack este o platformă dedicată protecției mediului,
+            oferind informații actuale despre zonele afectate de poluare
+            și soluții eficiente pentru reducerea impactului asupra naturii.
+        </p>
+
+        <p>
+            Scopul nostru este să creștem nivelul de conștientizare și să
+            inspirăm acțiuni responsabile pentru un viitor mai curat,
+            mai verde și mai sănătos pentru toți.
+        </p>
+
+        <button class="btn" onclick="window.location.href='despre.html'">
+            Descoperă mai mult
+        </button>
+    </div>
+</div>
+
+</body>
+</html>

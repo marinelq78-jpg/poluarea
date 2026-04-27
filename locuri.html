@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Locuri poluate</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f1f8f4;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: #e8f5e9;
+    animation: slideDown 0.8s ease;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.menu {
+    margin-left: auto;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.menu a {
+    margin: 0 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #66bb6a;
+    transform: scale(1.1);
+}
+
+.card {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.6s;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 20px;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ANIMATII */
+@keyframes slideDown {
+    from {transform: translateY(-50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">
+        <img src="Untitled design (1).png">
+        ECOTRACK
+    </div>
+
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="despre.html">Despre</a>
+      <a href="locuri.html">Locuri poluate</a>
+      <a href="reducere.html">Reducerea poluării</a>
+      <a href="info.html">Informează-te</a>
+    </div>
+</div>
+
+<!-- CARDURI -->
+
+<div class="card">
+<img src="poluarea aerului.jpg">
+<div class="content">
+<div class="title"><span>Poluarea Aerului</span><span>Lahore, Pakistan</span></div>
+<p>Lahore este considerat unul dintre cele mai poluate orașe din lume, în special din cauza combinației de factori industriali și urbani. Aerul conține cantități ridicate de particule fine (PM2.5), provenite din gazele de eșapament ale vehiculelor vechi, arderea combustibililor fosili și activitatea intensă a fabricilor, inclusiv cele de cărămidă. În plus, arderea resturilor agricole din regiunile apropiate contribuie semnificativ la formarea smogului dens.</p>
+
+<p>În sezonul rece, condițiile meteorologice agravează situația: temperaturile scăzute și lipsa vântului determină stagnarea aerului poluat la nivelul solului. Vizibilitatea scade drastic, iar locuitorii sunt nevoiți să poarte măști pentru a se proteja.</p>
+
+<p>Impactul asupra sănătății este major, fiind raportate frecvent cazuri de boli respiratorii, alergii, astm și afecțiuni cardiovasculare. Copiii sunt deosebit de vulnerabili, deoarece sistemul lor respirator este în dezvoltare. Deși autoritățile au implementat măsuri precum restricții de trafic și închiderea temporară a școlilor, problema persistă și necesită soluții pe termen lung.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="poluarea apei.jpg">
+<div class="content">
+<div class="title"><span>Poluarea Apei</span><span>Râul Buriganga, Bangladesh</span></div>
+<p>Râul Buriganga, care traversează capitala Dhaka, este un exemplu extrem de poluare a apei. De-a lungul anilor, acesta a devenit o adevărată „groapă de deșeuri”, primind zilnic cantități uriașe de substanțe toxice provenite din industrie, în special din tăbăcării, dar și din deșeuri menajere.</p>
+
+<p>Apa râului este aproape complet lipsită de oxigen, ceea ce face imposibilă supraviețuirea organismelor acvatice. În unele zone, culoarea apei este neagră, iar mirosul este foarte puternic. În ciuda acestui fapt, milioane de oameni depind de acest râu pentru diverse activități zilnice.</p>
+
+<p>Poluarea apei are efecte grave asupra sănătății populației, favorizând apariția bolilor infecțioase precum holera, dizenteria sau hepatita. De asemenea, ecosistemul a fost complet distrus, iar activitățile economice precum pescuitul au dispărut aproape în totalitate.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="poluarea solului.webp">
+<div class="content">
+<div class="title"><span>Poluarea Solului</span><span>Agbogbloshie, Ghana</span></div>
+<p>Agbogbloshie este una dintre cele mai mari zone de depozitare a deșeurilor electronice din lume. Aici ajung anual tone de echipamente electronice uzate, provenite în mare parte din țări dezvoltate.</p>
+
+<p>Localnicii, inclusiv copii, recuperează materiale valoroase precum cuprul prin arderea cablurilor și componentelor din plastic, proces care eliberează substanțe extrem de toxice în aer și sol. Metalele grele precum plumbul, mercurul și cadmiul se acumulează în sol, contaminând apa subterană și culturile agricole din zonă.</p>
+
+<p>Această poluare are consecințe grave asupra sănătății: intoxicații, probleme neurologice, afectarea sistemului imunitar și chiar boli cronice. În același timp, mediul natural este puternic degradat, iar zona a devenit aproape nelocuibilă pe termen lung.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="poluarea fonica.jpg">
+<div class="content">
+<div class="title"><span>Poluarea Fonică</span><span>Guangzhou, China</span></div>
+<p>Guangzhou este un exemplu de oraș în care poluarea fonică a devenit o problemă serioasă. Activitatea industrială intensă, traficul rutier constant și lucrările de construcții care au loc aproape non-stop generează un nivel ridicat de zgomot.</p>
+
+<p>Expunerea continuă la zgomot afectează sănătatea fizică și psihică a locuitorilor. Studiile arată că poluarea fonică poate duce la stres cronic, anxietate, insomnie și chiar probleme cardiovasculare. În plus, nivelurile ridicate de zgomot pot provoca pierderea auzului în timp.</p>
+
+<p>Deși există reglementări pentru limitarea zgomotului, dezvoltarea rapidă a orașului face dificilă aplicarea acestora. Astfel, poluarea fonică rămâne o problemă importantă pentru calitatea vieții.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="poluarea luminoasa.jpg">
+<div class="content">
+<div class="title"><span>Poluarea Luminoasă</span><span>Las Vegas, SUA</span></div>
+<p>Las Vegas este cunoscut pentru iluminatul său spectaculos, însă acest lucru vine cu un cost ecologic ridicat. Lumina artificială intensă emisă de cazinouri, hoteluri și panouri publicitare face ca orașul să fie unul dintre cele mai luminoase locuri de pe planetă.</p>
+
+<p>Această poluare afectează grav mediul natural. Păsările migratoare sunt dezorientate de lumina puternică și își pierd direcția, iar insectele sunt atrase și distruse în număr mare.</p>
+
+<p>Pentru oameni, expunerea constantă la lumină artificială perturbă ritmul circadian, afectând somnul și sănătatea generală. Lipsa întunericului natural poate duce la oboseală, stres și alte probleme de sănătate. Din acest motiv, tot mai multe orașe caută soluții de iluminat inteligent pentru reducerea impactului.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="poluarea termica.jpg">
+<div class="content">
+<div class="title"><span>Poluarea Termică</span><span>Estuarul râului Yangtze, China</span></div>
+<p>Poluarea termică apare atunci când apa utilizată pentru răcirea instalațiilor industriale este deversată înapoi în natură la temperaturi ridicate. În cazul râului Yangtze, numeroase centrale electrice contribuie la această problemă.</p>
+
+<p>Creșterea temperaturii apei afectează echilibrul ecosistemului, reducând nivelul de oxigen și provocând moartea peștilor și a altor organisme acvatice. De asemenea, temperaturile ridicate favorizează dezvoltarea algelor toxice, care pot distruge complet ecosistemul.</p>
+
+<p>Acest fenomen are și consecințe economice, afectând pescuitul și resursele naturale de care depind comunitățile locale.</p>
+</div>
+</div>
+<div class="card">
+<img src="poluarea radioactiva.jpg">
+<div class="content">
+<div class="title"><span>Poluarea Radioactivă</span><span>Hanford Site, SUA</span></div>
+<p>Hanford Site este unul dintre cele mai contaminate locuri din punct de vedere radioactiv din lume. Aici s-au produs materiale pentru arme nucleare timp de mai multe decenii, iar deșeurile rezultate au fost stocate în rezervoare subterane.</p>
+
+<p>O parte dintre aceste rezervoare au început să prezinte scurgeri, ceea ce a dus la contaminarea solului și a apelor subterane. Substanțele radioactive sunt extrem de periculoase, deoarece pot rămâne active timp de mii de ani și pot provoca boli grave, inclusiv cancer.</p>
+
+<p>Procesul de curățare a zonei este foarte complex și costisitor, necesitând tehnologii avansate și monitorizare constantă. Acest caz evidențiază impactul pe termen lung al activităților nucleare asupra mediului.</p>
+</div>
+</div>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+    cards.forEach(card => {
+        const top = card.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
